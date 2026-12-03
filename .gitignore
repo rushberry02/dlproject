@@ -2,3 +2,8 @@ venv/
 logs/ 
 __pycache__/ 
 *.pyc 
+comparison_results/
+ann_tuning_results/
+data/expanded/
+deployment/dependency-report.json
+deployment/*.zip

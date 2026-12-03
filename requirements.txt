@@ -4,4 +4,10 @@ numpy
 scikit-learn
 tensorboard
 matplotlib
-streamlit
+streamlit>=1.60,<2
+xgboost
+joblib
+keras-tuner==1.4.8
+scipy
+shap==0.46.0
+altair>=5,<7
