@@ -1,0 +1,17 @@
+{
+  "selection_metric": "validation ROC-AUC",
+  "selected_model": "XGBoost",
+  "kind": "xgboost",
+  "files": {
+    "Churn_Modelling.csv": "3996cd1fa372e0db0cd9c0ebac35bbd4e8e3c65fb942bb010c826e7b1eeef0a0",
+    "comparison_results_production/preprocessor.joblib": "71ba3f8501d8f341c6b05dfcc70561ddd27753f35cf911186d4639442f9eadd1",
+    "comparison_results_production/run_metadata.json": "7d2a210e8fb5bcd011461340dce09ad82a399ef952873c60f265d5a9f55cdb9f",
+    "comparison_results_production/test_metrics.csv": "5ed138dd0c09d317e40c507038ab2ab5465e6f03d570b06b75840faa78654fa7",
+    "comparison_results_production/test_predictions.csv": "871651722e1586f5ecd31261d389a9a2d12eaf8d6a3402a6e14b0ad8366ea54c",
+    "comparison_results_production/validation_metrics.csv": "bf103bbdc6edc5f8aeda12511578c6903eb6116036078d6cca4f1a4405c3d901",
+    "comparison_results_production/xgboost.json": "2d52bcd8f6ac5536bf1f51331ef6bc4c07d057482696ddfdaa8f711136c1c190",
+    "data/expanded/correlation_drift.csv": "017bc6c177df42e9e692ec94f29f7b3e519a23b895f99ac7dcd9befbb42333af",
+    "data/expanded/distribution_checks.png": "cc916c5662e735efeae64305225e622c1770c5f56cc42bec4e6fc11083ebb7cf",
+    "data/expanded/quality_report.json": "53e6b20220b2d53a792211f3d78842c3a649463c4aa9ad52c57301db5c68fc68"
+  }
+}

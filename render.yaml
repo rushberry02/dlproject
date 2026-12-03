@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: churn-studio
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: PORT
+        value: "10000"

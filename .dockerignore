@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!app.py
+!prediction_service.py
+!business_analytics.py
+!dashboard_views.py
+!data_pipeline.py
+!.streamlit/
+!.streamlit/config.toml
+!deployment/
+!deployment/requirements.lock
+!deployment/start.py
+!deployment/bundle/
+!deployment/bundle/**

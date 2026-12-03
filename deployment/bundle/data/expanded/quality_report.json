@@ -1,0 +1,152 @@
+{
+  "numeric": {
+    "CreditScore": {
+      "source_train_mean": 651.1025,
+      "synthetic_mean": 651.0548222222222,
+      "source_train_std": 96.64546748199905,
+      "synthetic_std": 91.73526614159353,
+      "ks_distance": 0.019033333333333347,
+      "mean_shift_in_source_std": 0.0004933265782650581
+    },
+    "Age": {
+      "source_train_mean": 38.959666666666664,
+      "synthetic_mean": 38.90032222222222,
+      "source_train_std": 10.482144458441228,
+      "synthetic_std": 9.96502778745881,
+      "ks_distance": 0.017722222222222223,
+      "mean_shift_in_source_std": 0.005661479354699381
+    },
+    "Tenure": {
+      "source_train_mean": 5.027833333333334,
+      "synthetic_mean": 5.0245,
+      "source_train_std": 2.907943373130303,
+      "synthetic_std": 2.820147613812999,
+      "ks_distance": 0.016100000000000003,
+      "mean_shift_in_source_std": 0.0011462855034022322
+    },
+    "Balance": {
+      "source_train_mean": 77261.09815499999,
+      "synthetic_mean": 77261.42000666667,
+      "source_train_std": 62284.91185087089,
+      "synthetic_std": 61431.75707929478,
+      "ks_distance": 0.01750000000000007,
+      "mean_shift_in_source_std": 5.1674098448218375e-06
+    },
+    "EstimatedSalary": {
+      "source_train_mean": 99452.1817,
+      "synthetic_mean": 99419.62332855555,
+      "source_train_std": 57283.092853428345,
+      "synthetic_std": 54964.5133354262,
+      "ks_distance": 0.02396666666666658,
+      "mean_shift_in_source_std": 0.0005683766330103534
+    }
+  },
+  "categorical": {
+    "Geography": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "France": 0.49666666666666665,
+        "Spain": 0.25266666666666665,
+        "Germany": 0.25066666666666665
+      },
+      "synthetic": {
+        "France": 0.49666666666666665,
+        "Spain": 0.25266666666666665,
+        "Germany": 0.25066666666666665
+      }
+    },
+    "Gender": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "Male": 0.546,
+        "Female": 0.454
+      },
+      "synthetic": {
+        "Male": 0.546,
+        "Female": 0.454
+      }
+    },
+    "NumOfProducts": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "1": 0.5061666666666667,
+        "2": 0.4603333333333333,
+        "3": 0.027,
+        "4": 0.0065
+      },
+      "synthetic": {
+        "1": 0.5061666666666667,
+        "2": 0.4603333333333333,
+        "3": 0.027,
+        "4": 0.0065
+      }
+    },
+    "HasCrCard": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "1": 0.7096666666666667,
+        "0": 0.29033333333333333
+      },
+      "synthetic": {
+        "1": 0.7096666666666667,
+        "0": 0.29033333333333333
+      }
+    },
+    "IsActiveMember": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "1": 0.5155,
+        "0": 0.4845
+      },
+      "synthetic": {
+        "1": 0.5155,
+        "0": 0.4845
+      }
+    },
+    "Exited": {
+      "total_variation_distance": 0.0,
+      "source_train": {
+        "0": 0.7961666666666667,
+        "1": 0.20383333333333334
+      },
+      "synthetic": {
+        "0": 0.7961666666666667,
+        "1": 0.20383333333333334
+      }
+    }
+  },
+  "max_absolute_numeric_correlation_drift": 0.016254197948753824,
+  "zero_balance_rate": {
+    "source_train": 0.3551666666666667,
+    "synthetic": 0.3551666666666667
+  },
+  "limitations": [
+    "Synthetic rows are variations of the source training population, not new observations.",
+    "Labels are inherited from same-class donors, not measured customer outcomes.",
+    "Source biases and omissions remain; no new countries, time trends, or behavioral evidence are added.",
+    "Distribution similarity does not prove realism, privacy, or improved predictive performance."
+  ],
+  "source_audit": {
+    "rows": 10000,
+    "missing_cells": 0,
+    "duplicate_customer_ids": 0,
+    "duplicate_feature_rows": 0,
+    "churn_rate": 0.2037,
+    "note": "No source values were imputed, relabeled, or silently corrected."
+  },
+  "total_rows": 100000,
+  "synthetic_rows": 90000,
+  "partitions": {
+    "train": 96000,
+    "validation": 2000,
+    "test": 2000
+  },
+  "seed": 42,
+  "source_sha256": "3996cd1fa372e0db0cd9c0ebac35bbd4e8e3c65fb942bb010c826e7b1eeef0a0",
+  "output_sha256": "22e1d032dfbce5613d84c32b2a5e62ca50a4f3d3f18a58fe242a42db67f8a08b",
+  "method": "Same-category/same-label local-neighbor smoothing with bounded small numeric perturbations; zero balances preserved.",
+  "duplicate_feature_rows": 0,
+  "duplicate_customer_ids": 0,
+  "label_policy": "Inherited from training donor; Exited is never a predictor.",
+  "provenance": "SourceRowIndex and NeighborRowIndex refer to zero-based original CSV rows; IDs and names for synthetic rows are placeholders."
+}
